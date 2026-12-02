@@ -31,9 +31,10 @@ L'IA me permet d'accélérer, de m'inspirer et de produire des solutions au-del�
 | **Site web CBCA Kyeshero (design)** | Design complet du site de la Paroisse CBCA Kyeshero : design system, maquettes desktop et mobile, prototype interactif ; développement assuré par Kwetu Best Technology | Figma · Design system |
 | **versets-du-jour** | Outil ChurchTech de production des visuels « verset du jour » : français, anglais, swahili, lingala, 13 Bibles intégrées, thème personnalisable, export prêt à publier | JavaScript · Canvas · Hors ligne |
 | [**on-the-rock-site**](https://on-the-rock.pages.dev) | Site web d'ON THE ROCK : services, réalisations, références clients, commande en ligne via WhatsApp et e-mail, importée dans l'ERP sans ressaisie, administration sans code | Astro · Pages CMS · Cloudflare Pages (v2.4) |
-| **on-the-rock-erp-v2** | ERP d'une imprimerie, en production (v2.1) : ventes et caisse USD/CDF, atelier, CRM, paie RDC, plan stratégique, fiscal, mobile, import des commandes du site, documents PDF sur une page | Node.js · SQLite · Windows |
+| **on-the-rock-erp-v2.2** | Progiciel de gestion intégré d'une imprimerie (v2.2) : application de bureau serveur + postes en réseau local sécurisé (HTTPS épinglé, postes approuvés, audit chaîné), travail hors ligne avec synchronisation, sauvegardes chiffrées, comptabilité SYSCOHADA automatique, gestion des documents reçus et émis, téléphone du dirigeant | Electron · Node.js · SQLite · Windows |
 | **Logiciel d'élections paroissiales** | Scrutin sur réseau local : postes de vote, dépouillement et résultats, édition personnalisable par paroisse | JavaScript · Hors ligne |
-| **on-the-rock-erp-v1** | Première version de l'ERP (archivée) | Node.js · SQLite |
+| **Gestionnaire de réseau d'entreprise** | Outil de supervision et d'administration du réseau local d'une PME (en conception) | — |
+| **on-the-rock-erp-v1 / v2** | Versions précédentes de l'ERP (archivées) : v2.1 en exécutable Windows unique, import des commandes du site | Node.js · SQLite |
 | **nuru-memoire-bi-2025** | Mémoire de Master 2 : tableau de bord ISO 50001 d'un mini-réseau solaire | Power BI · DAX · MySQL · Python |
 | [**rapport-power-bi-test-git**](https://github.com/Pierremiyisa/rapport-power-bi-test-git) | Versionnement Git d'un rapport Power BI (PBIP) | Power BI · TMDL |
 
