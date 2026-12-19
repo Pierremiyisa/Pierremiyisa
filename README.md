@@ -27,6 +27,7 @@ L'IA me permet d'accélérer, de m'inspirer et de produire des solutions au-del�
 |---|---|---|
 | **Rock Protect** | Antivirus et maintenance tout-en-un pour Windows, conçu à Goma contre le ver USB Mayundo (USB-Explorer) et les voleurs de mots de passe : service de protection permanente des clés USB (analyse, quarantaine, récupération des fichiers cachés, vaccination), nettoyage du PC, réparation de Defender, nettoyage du disque, programmes gourmands, diagnostic de lenteur et réparation de Windows, mises à jour hors ligne signées, application de bureau, installateur et guides PDF, autoprotection (logiciel verrouillé, supports piégés sans effet), français et anglais (v0.3, en service) | C# · .NET 8 · Avalonia · Service Windows · NSIS |
 | **Rock Presenter** | Logiciel ChurchTech de projection pour les cultes, hors ligne : chants et recueils multilingues, 13 Bibles (français, swahili, anglais, lingala), recherche intelligente, PowerPoint et PDF des prédicateurs, multi-écrans, NDI et OBS, lower thirds, estrade et chrono de la liturgie, télécommande sur téléphone, migration depuis VideoPsalm, EasyWorship, ProPresenter, FreeShow et OpenLP, recueils de cantiques en 4 langues, historique, export TXT/PDF (v2.0) | Electron · JavaScript · NDI · Windows |
+| **Rock Praise** | Application Android de cantiques, compagne de Rock Presenter : 8 recueils et 1 488 chants en français, swahili, kinande, lingala et anglais, hors ligne. Recherche par numéro, titre ou paroles (sans souci des accents), renvois automatiques d'un même cantique entre recueils, mode culte plein écran, lecteur de mélodies flottant, favoris et récents, thèmes clair et sombre, verset de louange du jour, import de recueils et de mélodies reçus par WhatsApp. APK compilé automatiquement, guides d'utilisation et d'administration en PDF (v1.0) | Flutter · Dart · Android · GitHub Actions |
 | **Quick Brand** | Extension Adobe Illustrator qui génère une charte graphique complète (jusqu'à 35 pages modifiables) à partir d'un logo et d'un formulaire : 6 styles, français ou anglais, export AI, PDF et PNG. Produit digital ON THE ROCK (v1.0) | JavaScript · CEP · ExtendScript |
 | **RECONSTRUCT** | Kit IA « affiche → calques » : Claude analyse une affiche et produit un script qui la reconstruit en fichier Photoshop, Illustrator ou InDesign multicalque, éditable élément par élément | Claude · ExtendScript · Python |
 | **Site web CBCA Kyeshero (design)** | Design complet du site de la Paroisse CBCA Kyeshero : design system, maquettes desktop et mobile, prototype interactif ; développement assuré par Kwetu Best Technology | Figma · Design system |
@@ -94,6 +95,7 @@ L'IA me permet d'accélérer, de m'inspirer et de produire des solutions au-del�
   <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white" alt="Astro">
   <img src="https://img.shields.io/badge/Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Pages">
+  <img src="https://img.shields.io/badge/Flutter%20%2F%20Dart-02569B?logo=flutter&logoColor=white" alt="Flutter et Dart">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?logo=dotnet&logoColor=white" alt="C# et .NET">
   <img src="https://img.shields.io/badge/ExtendScript%20%26%20CEP-Adobe-FF0000" alt="ExtendScript et CEP pour Adobe">
@@ -101,4 +103,4 @@ L'IA me permet d'accélérer, de m'inspirer et de produire des solutions au-del�
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
 </p>
 
-- **Vibe coding, vibe design et vibe motion :** ERP, sites web, extensions Adobe, outils ChurchTech, cybersécurité et maintenance (Rock Protect), visuels et animations
+- **Vibe coding, vibe design et vibe motion :** ERP, sites web, extensions Adobe, outils ChurchTech (dont l'application mobile Rock Praise), cybersécurité et maintenance (Rock Protect), visuels et animations
