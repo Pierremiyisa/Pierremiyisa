@@ -38,7 +38,7 @@ L'IA me permet d'accélérer, de m'inspirer et de produire des solutions au-del�
 | **Gestionnaire de réseau d'entreprise** | Outil de supervision et d'administration du réseau local d'une PME (en conception) | — |
 | **on-the-rock-erp-v1 / v2** | Versions précédentes de l'ERP (archivées) : v2.1 en exécutable Windows unique, import des commandes du site | Node.js · SQLite |
 | **nuru-memoire-bi-2025** | Mémoire de Master 2 : tableau de bord ISO 50001 d'un mini-réseau solaire | Power BI · DAX · MySQL · Python |
-| [**rapport-power-bi-test-git**](https://github.com/Pierremiyisa/rapport-power-bi-test-git) | Versionnement Git d'un rapport Power BI (PBIP) | Power BI · TMDL |
+| **rapport-power-bi-test-git** | Versionnement Git d'un rapport Power BI (PBIP) | Power BI · TMDL |
 
 ### Compétences
 
